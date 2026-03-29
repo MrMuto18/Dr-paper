@@ -1,0 +1,3589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dr Pepper - 23 Flavors twisted into one obsession. Discover the legendary taste that's been impossible to copy since 1885.">
+    <meta name="keywords" content="Dr Pepper, soda, soft drink, 23 flavors, carbonated beverage">
+    <meta name="author" content="Dr Pepper">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://drpepper.com/">
+    <meta property="og:title" content="Dr Pepper - 23 Flavors. One Obsession.">
+    <meta property="og:description"
+        content="There's nothing else like it. 23 flavors twisted into one obsession since 1885.">
+    <meta property="og:image" content="https://drpepper.com/og-image.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://drpepper.com/">
+    <meta property="twitter:title" content="Dr Pepper - 23 Flavors. One Obsession.">
+    <meta property="twitter:description"
+        content="There's nothing else like it. 23 flavors twisted into one obsession since 1885.">
+
+    <title>Dr Pepper | 23 Flavors. One Obsession.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ===== CSS CUSTOM PROPERTIES ===== */
+        :root {
+            /* Colors */
+            --crimson: #C0392B;
+            --deep-red: #8B0000;
+            --dark-crimson: #9B1C1C;
+            --black: #1A1A1A;
+            --near-black: #0D0D0D;
+            --cream: #F5F0E8;
+            --gold: #D4A017;
+            --white: #FFFFFF;
+            --dark-card: #1E1E1E;
+            --warm-black: #1C1410;
+
+            /* Typography Scale */
+            --text-xs: 0.75rem;
+            --text-sm: 0.875rem;
+            --text-base: 1rem;
+            --text-lg: 1.125rem;
+            --text-xl: 1.25rem;
+            --text-2xl: 1.5rem;
+            --text-3xl: 1.875rem;
+            --text-4xl: 2.25rem;
+            --text-5xl: 3rem;
+            --text-6xl: 3.75rem;
+            --text-7xl: 4.5rem;
+            --text-8xl: 6rem;
+            --text-9xl: 8rem;
+
+            /* Spacing Scale */
+            --space-1: 0.25rem;
+            --space-2: 0.5rem;
+            --space-3: 0.75rem;
+            --space-4: 1rem;
+            --space-5: 1.25rem;
+            --space-6: 1.5rem;
+            --space-8: 2rem;
+            --space-10: 2.5rem;
+            --space-12: 3rem;
+            --space-16: 4rem;
+            --space-20: 5rem;
+            --space-24: 6rem;
+            --space-32: 8rem;
+
+            /* Border Radius */
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --radius-xl: 16px;
+            --radius-2xl: 24px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
+            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.6);
+            --shadow-glow: 0 0 30px rgba(192, 57, 43, 0.5);
+            --shadow-gold-glow: 0 0 20px rgba(212, 160, 23, 0.4);
+
+            /* Transitions */
+            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+            /* Fonts */
+            --font-display: 'Bebas Neue', sans-serif;
+            --font-body: 'DM Sans', sans-serif;
+        }
+
+        /* ===== CSS RESET ===== */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: var(--text-base);
+            line-height: 1.6;
+            color: var(--cream);
+            background-color: var(--black);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+            opacity: 0;
+            animation: fadeInBody 0.6s ease forwards;
+        }
+
+        @keyframes fadeInBody {
+            to {
+                opacity: 1;
+            }
+        }
+
+        img,
+        picture,
+        video,
+        canvas,
+        svg {
+            display: block;
+            max-width: 100%;
+        }
+
+        input,
+        button,
+        textarea,
+        select {
+            font: inherit;
+        }
+
+        p,
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            overflow-wrap: break-word;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        ul,
+        ol {
+            list-style: none;
+        }
+
+        /* ===== SCROLLBAR STYLING ===== */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--black);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--deep-red);
+            border-radius: var(--radius-full);
+            border: 2px solid var(--black);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--crimson);
+        }
+
+        /* ===== NOISE TEXTURE OVERLAY ===== */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+        }
+
+        /* ===== SCROLL PROGRESS BAR ===== */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--deep-red), var(--crimson), var(--gold));
+            z-index: 10001;
+            transition: width 0.1s linear;
+        }
+
+        /* ===== SKIP TO CONTENT ===== */
+        .skip-link {
+            position: absolute;
+            top: -100%;
+            left: var(--space-4);
+            padding: var(--space-3) var(--space-6);
+            background: var(--crimson);
+            color: var(--white);
+            font-weight: 600;
+            border-radius: var(--radius-md);
+            z-index: 10002;
+            transition: top var(--transition-fast);
+        }
+
+        .skip-link:focus {
+            top: var(--space-4);
+            outline: 2px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        /* ===== NAVIGATION ===== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: var(--space-4) var(--space-6);
+            background: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(192, 57, 43, 0.1);
+            transition: all var(--transition-base);
+        }
+
+        .nav.scrolled {
+            background: rgba(13, 13, 13, 0.95);
+            border-bottom: 1px solid rgba(192, 57, 43, 0.3);
+            padding: var(--space-3) var(--space-6);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: var(--text-2xl);
+            color: var(--crimson);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        .nav-link {
+            font-family: var(--font-body);
+            font-size: var(--text-sm);
+            font-weight: 500;
+            color: var(--cream);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding: var(--space-2) 0;
+            transition: color var(--transition-fast);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width var(--transition-base);
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--gold);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 4px;
+        }
+
+        .nav-cta {
+            font-family: var(--font-display);
+            font-size: var(--text-sm);
+            padding: var(--space-3) var(--space-6);
+            background: var(--crimson);
+            color: var(--white);
+            border-radius: var(--radius-sm);
+            letter-spacing: 1px;
+            transition: all var(--transition-base);
+        }
+
+        .nav-cta:hover {
+            background: var(--deep-red);
+            transform: scale(1.03);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .nav-cta:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 4px;
+        }
+
+        /* Mobile Navigation */
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            padding: var(--space-2);
+            z-index: 1001;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--cream);
+            transition: all var(--transition-base);
+        }
+
+        .nav-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .nav-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 320px;
+                height: 100vh;
+                background: var(--near-black);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: var(--space-24) var(--space-8);
+                gap: var(--space-6);
+                transition: right var(--transition-base);
+                border-left: 1px solid rgba(192, 57, 43, 0.3);
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-link {
+                font-size: var(--text-lg);
+            }
+
+            .nav-cta {
+                width: 100%;
+                text-align: center;
+                margin-top: var(--space-4);
+            }
+        }
+
+        /* ===== MOBILE STICKY CTA ===== */
+        .mobile-sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: var(--space-4);
+            background: var(--crimson);
+            z-index: 999;
+            transform: translateY(100%);
+            transition: transform var(--transition-base);
+        }
+
+        .mobile-sticky-cta.visible {
+            transform: translateY(0);
+        }
+
+        .mobile-sticky-cta a {
+            display: block;
+            text-align: center;
+            font-family: var(--font-display);
+            font-size: var(--text-lg);
+            color: var(--white);
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-sticky-cta {
+                display: block;
+            }
+        }
+
+        /* ===== TOAST NOTIFICATION ===== */
+        .toast {
+            position: fixed;
+            bottom: 100px;
+            right: var(--space-6);
+            max-width: 340px;
+            padding: var(--space-4) var(--space-6);
+            background: var(--dark-card);
+            border: 1px solid var(--gold);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+            z-index: 1001;
+            transform: translateX(400px);
+            opacity: 0;
+            transition: all var(--transition-base);
+        }
+
+        .toast.visible {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .toast-content {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-3);
+        }
+
+        .toast-icon {
+            font-size: var(--text-2xl);
+        }
+
+        .toast-text {
+            flex: 1;
+        }
+
+        .toast-text p {
+            font-size: var(--text-sm);
+            color: var(--cream);
+            margin-bottom: var(--space-2);
+        }
+
+        .toast-text a {
+            color: var(--gold);
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .toast-close {
+            color: var(--cream);
+            opacity: 0.6;
+            font-size: var(--text-xl);
+            transition: opacity var(--transition-fast);
+        }
+
+        .toast-close:hover {
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .toast {
+                left: var(--space-4);
+                right: var(--space-4);
+                bottom: 80px;
+                max-width: none;
+                transform: translateY(100px);
+            }
+
+            .toast.visible {
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== SECTION BASE STYLES ===== */
+        section {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-6);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--space-16);
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-4xl), 8vw, var(--text-7xl));
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.1;
+        }
+
+        .section-subtitle {
+            font-size: var(--text-lg);
+            color: var(--cream);
+            opacity: 0.8;
+            max-width: 600px;
+            margin: var(--space-4) auto 0;
+        }
+
+        /* ===== HERO SECTION ===== */
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: var(--space-24) 0 var(--space-16);
+            background: var(--black);
+            position: relative;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at 60% 50%, rgba(139, 0, 0, 0.4) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        #hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle, rgba(192, 57, 43, 0.15) 1px, transparent 1px);
+            background-size: 30px 30px;
+            pointer-events: none;
+            opacity: 0.5;
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 var(--space-6);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-12);
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.2s;
+            opacity: 0;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-overline {
+            font-family: var(--font-body);
+            font-size: var(--text-xs);
+            font-weight: 600;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: var(--space-4);
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.3s;
+            opacity: 0;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-5xl), 10vw, var(--text-9xl));
+            line-height: 0.95;
+            color: var(--cream);
+            text-transform: uppercase;
+            margin-bottom: var(--space-6);
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.4s;
+            opacity: 0;
+        }
+
+        .hero-title .highlight {
+            color: var(--crimson);
+            display: block;
+        }
+
+        .hero-subtitle {
+            font-size: var(--text-lg);
+            color: var(--cream);
+            opacity: 0.85;
+            max-width: 480px;
+            margin-bottom: var(--space-8);
+            font-weight: 500;
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.5s;
+            opacity: 0;
+        }
+
+        .hero-ctas {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-4);
+            margin-bottom: var(--space-8);
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.6s;
+            opacity: 0;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            font-family: var(--font-display);
+            font-size: var(--text-lg);
+            padding: var(--space-4) var(--space-8);
+            background: var(--crimson);
+            color: var(--white);
+            border-radius: var(--radius-sm);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+            transition: all var(--transition-base);
+            will-change: transform;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.03);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 4px;
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            font-family: var(--font-body);
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gold);
+            padding: var(--space-2) 0;
+            transition: all var(--transition-fast);
+        }
+
+        .btn-secondary:hover {
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .btn-secondary:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 4px;
+        }
+
+        .hero-social-proof {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            font-size: var(--text-sm);
+            color: var(--cream);
+            opacity: 0.7;
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.7s;
+            opacity: 0;
+        }
+
+        .hero-social-proof .stars {
+            display: flex;
+            gap: 2px;
+            color: var(--gold);
+        }
+
+        /* Hero Visual */
+        .hero-visual {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeUp 0.8s ease forwards;
+            animation-delay: 0.5s;
+            opacity: 0;
+        }
+
+        .can-container {
+            position: relative;
+            width: 280px;
+            height: 450px;
+            perspective: 1000px;
+        }
+
+        .can {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            animation: rotateCan 20s linear infinite;
+        }
+
+        @keyframes rotateCan {
+            from {
+                transform: rotateY(0deg);
+            }
+
+            to {
+                transform: rotateY(360deg);
+            }
+        }
+
+        .can-body {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #5a0000 0%, var(--deep-red) 30%, var(--crimson) 50%, var(--deep-red) 70%, #3a0000 100%);
+            border-radius: 20px;
+            box-shadow:
+                inset 0 0 60px rgba(0, 0, 0, 0.5),
+                0 0 80px rgba(192, 57, 43, 0.5),
+                0 0 120px rgba(212, 160, 23, 0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .can-body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 30px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.3), transparent);
+            border-radius: 20px 20px 0 0;
+        }
+
+        .can-body::after {
+            content: '';
+            position: absolute;
+            top: 10%;
+            right: 15%;
+            width: 30%;
+            height: 60%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.1));
+            transform: skewX(-10deg);
+        }
+
+        .can-top {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70%;
+            height: 20px;
+            background: linear-gradient(to bottom, #888, #555, #888);
+            border-radius: 50%;
+            box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.3);
+        }
+
+        .can-tab {
+            position: absolute;
+            top: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 25px;
+            height: 35px;
+            background: linear-gradient(to bottom, #aaa, #666);
+            border-radius: 5px 5px 10px 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .can-tab::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 15px;
+            background: transparent;
+            border: 3px solid #888;
+            border-radius: 50%;
+        }
+
+        .can-logo {
+            font-family: var(--font-display);
+            font-size: var(--text-3xl);
+            color: var(--white);
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .can-logo .dr {
+            display: block;
+            font-size: var(--text-xl);
+            letter-spacing: 3px;
+        }
+
+        .can-logo .pepper {
+            display: block;
+            font-size: var(--text-4xl);
+            letter-spacing: 2px;
+        }
+
+        .can-tagline {
+            font-size: var(--text-xs);
+            color: var(--cream);
+            margin-top: var(--space-2);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.9;
+        }
+
+        /* Condensation drops */
+        .drop {
+            position: absolute;
+            width: 8px;
+            height: 12px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.4));
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            opacity: 0;
+            animation: drip 4s ease-in-out infinite;
+        }
+
+        .drop:nth-child(1) {
+            left: 20%;
+            top: 30%;
+            animation-delay: 0s;
+        }
+
+        .drop:nth-child(2) {
+            left: 70%;
+            top: 40%;
+            animation-delay: 1.5s;
+        }
+
+        .drop:nth-child(3) {
+            left: 40%;
+            top: 50%;
+            animation-delay: 3s;
+        }
+
+        @keyframes drip {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: translateY(0);
+            }
+
+            10% {
+                opacity: 0.8;
+            }
+
+            90% {
+                opacity: 0.5;
+            }
+
+            100% {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+        }
+
+        /* Flavor badges */
+        .flavor-badges {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .flavor-badge {
+            position: absolute;
+            padding: var(--space-2) var(--space-4);
+            background: rgba(26, 26, 26, 0.9);
+            border: 1px solid var(--gold);
+            border-radius: var(--radius-full);
+            font-size: var(--text-xs);
+            font-weight: 600;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            opacity: 0;
+            animation: floatBadge 3s ease-in-out infinite;
+        }
+
+        .flavor-badge:nth-child(1) {
+            top: 10%;
+            right: -20%;
+            animation-delay: 0s;
+        }
+
+        .flavor-badge:nth-child(2) {
+            top: 30%;
+            left: -30%;
+            animation-delay: 0.5s;
+        }
+
+        .flavor-badge:nth-child(3) {
+            bottom: 30%;
+            right: -25%;
+            animation-delay: 1s;
+        }
+
+        .flavor-badge:nth-child(4) {
+            bottom: 10%;
+            left: -20%;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes floatBadge {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            20%,
+            80% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: var(--space-8);
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--space-2);
+            color: var(--cream);
+            opacity: 0.6;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        .scroll-indicator span {
+            font-size: var(--text-xs);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .scroll-indicator .arrow {
+            font-size: var(--text-xl);
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(10px);
+            }
+        }
+
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content {
+                order: 2;
+            }
+
+            .hero-visual {
+                order: 1;
+            }
+
+            .hero-subtitle {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-ctas {
+                align-items: center;
+            }
+
+            .hero-social-proof {
+                justify-content: center;
+            }
+
+            .can-container {
+                width: 200px;
+                height: 320px;
+            }
+        }
+
+        /* ===== FLAVORS SECTION ===== */
+        #flavors {
+            padding: var(--space-24) 0;
+            background: #111;
+            position: relative;
+        }
+
+        #flavors::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, rgba(139, 0, 0, 0.15) 100%);
+            pointer-events: none;
+        }
+
+        .flavors-header {
+            text-align: center;
+            margin-bottom: var(--space-12);
+        }
+
+        .flavors-title {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-4xl), 8vw, var(--text-7xl));
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: var(--space-4);
+        }
+
+        .flavors-title .underline {
+            position: relative;
+            display: inline-block;
+        }
+
+        .flavors-title .underline::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--crimson);
+        }
+
+        .flavors-subtitle {
+            font-size: var(--text-lg);
+            color: var(--cream);
+            opacity: 0.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .flavors-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: var(--space-4);
+            margin-bottom: var(--space-12);
+        }
+
+        .flavor-tile {
+            perspective: 1000px;
+            height: 180px;
+            cursor: pointer;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        .flavor-tile.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .flavor-tile-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .flavor-tile.flipped .flavor-tile-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flavor-front,
+        .flavor-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: var(--radius-lg);
+            padding: var(--space-4);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .flavor-front {
+            background: var(--dark-card);
+            border: 1px solid rgba(192, 57, 43, 0.2);
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: all var(--transition-base);
+        }
+
+        .flavor-tile:hover .flavor-front {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(192, 57, 43, 0.3);
+            border-color: var(--crimson);
+        }
+
+        .flavor-icon {
+            font-size: var(--text-3xl);
+            margin-bottom: var(--space-2);
+        }
+
+        .flavor-name {
+            font-family: var(--font-display);
+            font-size: var(--text-lg);
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--space-2);
+        }
+
+        .flavor-note {
+            font-size: var(--text-xs);
+            color: var(--cream);
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all var(--transition-base);
+        }
+
+        .flavor-tile:hover .flavor-note {
+            opacity: 0.8;
+            transform: translateY(0);
+        }
+
+        .flavor-back {
+            background: var(--deep-red);
+            transform: rotateY(180deg);
+            padding: var(--space-4);
+        }
+
+        .flavor-back-title {
+            font-family: var(--font-display);
+            font-size: var(--text-base);
+            color: var(--white);
+            text-transform: uppercase;
+            margin-bottom: var(--space-3);
+        }
+
+        .flavor-intensity {
+            margin-bottom: var(--space-3);
+        }
+
+        .flavor-intensity-label {
+            font-size: var(--text-xs);
+            color: var(--cream);
+            margin-bottom: var(--space-1);
+        }
+
+        .flavor-intensity-bar {
+            width: 100%;
+            height: 6px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--radius-full);
+            overflow: hidden;
+        }
+
+        .flavor-intensity-fill {
+            height: 100%;
+            background: var(--gold);
+            border-radius: var(--radius-full);
+            transition: width 0.5s ease;
+        }
+
+        .flavor-pairing {
+            font-size: var(--text-xs);
+            color: var(--cream);
+            opacity: 0.9;
+            flex: 1;
+        }
+
+        .flavor-share {
+            font-size: var(--text-xs);
+            padding: var(--space-2) var(--space-3);
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--white);
+            border-radius: var(--radius-sm);
+            text-align: center;
+            transition: background var(--transition-fast);
+        }
+
+        .flavor-share:hover {
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .flavors-cta {
+            text-align: center;
+        }
+
+        @media (max-width: 1024px) {
+            .flavors-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .flavors-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: var(--space-3);
+            }
+
+            .flavor-tile {
+                height: 150px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .flavors-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* ===== STORY SECTION ===== */
+        #story {
+            padding: var(--space-24) 0;
+            background: var(--warm-black);
+            position: relative;
+        }
+
+        .story-wave {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60px;
+            overflow: hidden;
+        }
+
+        .story-wave svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .story-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-16);
+            align-items: center;
+            padding: var(--space-16) 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .story-block.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .story-block:nth-child(even) {
+            direction: rtl;
+        }
+
+        .story-block:nth-child(even)>* {
+            direction: ltr;
+        }
+
+        .story-content {
+            max-width: 540px;
+        }
+
+        .story-year {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-6xl), 15vw, var(--text-9xl));
+            color: var(--crimson);
+            line-height: 1;
+            margin-bottom: var(--space-4);
+            opacity: 0.8;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-2xl), 4vw, var(--text-4xl));
+            color: var(--cream);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--space-4);
+        }
+
+        .story-body {
+            font-size: var(--text-lg);
+            color: var(--cream);
+            opacity: 0.85;
+            line-height: 1.8;
+        }
+
+        .story-visual {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 300px;
+        }
+
+        /* Apothecary bottle */
+        .apothecary-bottle {
+            width: 120px;
+            height: 200px;
+            position: relative;
+        }
+
+        .bottle-body {
+            width: 100%;
+            height: 150px;
+            background: linear-gradient(to right, rgba(139, 0, 0, 0.6), rgba(139, 0, 0, 0.3));
+            border-radius: 10px 10px 20px 20px;
+            position: absolute;
+            bottom: 0;
+            border: 2px solid var(--gold);
+        }
+
+        .bottle-neck {
+            width: 40%;
+            height: 50px;
+            background: linear-gradient(to right, rgba(139, 0, 0, 0.6), rgba(139, 0, 0, 0.3));
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 5px 5px 0 0;
+            border: 2px solid var(--gold);
+            border-bottom: none;
+        }
+
+        .bottle-label {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-family: var(--font-display);
+            font-size: var(--text-xs);
+            color: var(--gold);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Vault door */
+        .vault-door {
+            width: 150px;
+            height: 150px;
+            border: 4px solid var(--gold);
+            border-radius: 50%;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: vaultPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes vaultPulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(212, 160, 23, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 40px rgba(212, 160, 23, 0.6);
+            }
+        }
+
+        .vault-handle {
+            width: 60px;
+            height: 60px;
+            border: 3px solid var(--gold);
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .vault-handle::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 30px;
+            height: 30px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .vault-spokes {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        .vault-spokes::before,
+        .vault-spokes::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 80%;
+            height: 2px;
+            background: var(--gold);
+            opacity: 0.5;
+        }
+
+        .vault-spokes::before {
+            transform: translate(-50%, -50%) rotate(45deg);
+        }
+
+        .vault-spokes::after {
+            transform: translate(-50%, -50%) rotate(-45deg);
+        }
+
+        /* Timeline */
+        .timeline {
+            width: 100%;
+            max-width: 300px;
+            position: relative;
+        }
+
+        .timeline-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(212, 160, 23, 0.3);
+            border-radius: var(--radius-full);
+            position: relative;
+        }
+
+        .timeline-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 0;
+            background: var(--gold);
+            border-radius: var(--radius-full);
+            transition: width 1.5s ease;
+        }
+
+        .timeline.visible .timeline-fill {
+            width: 100%;
+        }
+
+        .timeline-dots {
+            display: flex;
+            justify-content: space-between;
+            margin-top: var(--space-3);
+        }
+
+        .timeline-dot {
+            text-align: center;
+        }
+
+        .timeline-dot-circle {
+            width: 12px;
+            height: 12px;
+            background: var(--gold);
+            border-radius: 50%;
+            margin: 0 auto var(--space-1);
+        }
+
+        .timeline-dot-year {
+            font-family: var(--font-display);
+            font-size: var(--text-sm);
+            color: var(--gold);
+        }
+
+        /* Pull quote */
+        .story-quote {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-xl), 3vw, var(--text-3xl));
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: var(--space-8) 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .story-quote::before,
+        .story-quote::after {
+            content: '"';
+            color: var(--crimson);
+            font-size: 1.5em;
+        }
+
+        @media (max-width: 768px) {
+            .story-block {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .story-block:nth-child(even) {
+                direction: ltr;
+            }
+
+            .story-content {
+                max-width: 100%;
+            }
+
+            .story-visual {
+                min-height: 200px;
+            }
+        }
+
+        /* ===== PRODUCTS SECTION ===== */
+        #products {
+            padding: var(--space-24) 0;
+            background: var(--near-black);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bokeh {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+            pointer-events: none;
+        }
+
+        .bokeh-1 {
+            width: 400px;
+            height: 400px;
+            background: var(--crimson);
+            top: 10%;
+            left: -10%;
+        }
+
+        .bokeh-2 {
+            width: 300px;
+            height: 300px;
+            background: var(--deep-red);
+            top: 50%;
+            right: -5%;
+        }
+
+        .bokeh-3 {
+            width: 350px;
+            height: 350px;
+            background: var(--crimson);
+            bottom: 10%;
+            left: 30%;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-6);
+            position: relative;
+            z-index: 1;
+            margin-bottom: var(--space-12);
+        }
+
+        .product-card {
+            background: rgba(30, 30, 30, 0.8);
+            border: 1px solid rgba(192, 57, 43, 0.2);
+            border-radius: var(--radius-xl);
+            padding: var(--space-6);
+            position: relative;
+            transition: all var(--transition-base);
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .product-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 0%, var(--card-color, transparent) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity var(--transition-base);
+            pointer-events: none;
+        }
+
+        .product-card:hover {
+            transform: scale(1.04) translateY(-6px);
+            border-color: var(--crimson);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .product-card:hover::before {
+            opacity: 0.2;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: var(--space-4);
+            right: var(--space-4);
+            padding: var(--space-1) var(--space-3);
+            background: var(--gold);
+            color: var(--black);
+            font-size: var(--text-xs);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: var(--radius-sm);
+        }
+
+        .product-swatch {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: var(--space-4);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .product-name {
+            font-family: var(--font-display);
+            font-size: var(--text-2xl);
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--space-2);
+        }
+
+        .product-tagline {
+            font-style: italic;
+            color: var(--cream);
+            opacity: 0.8;
+            margin-bottom: var(--space-4);
+        }
+
+        .product-intensity {
+            display: flex;
+            gap: var(--space-1);
+            margin-bottom: var(--space-4);
+        }
+
+        .intensity-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(192, 57, 43, 0.3);
+        }
+
+        .intensity-dot.filled {
+            background: var(--crimson);
+        }
+
+        .product-cta {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: var(--text-sm);
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            transition: gap var(--transition-fast);
+        }
+
+        .product-cta:hover {
+            gap: var(--space-3);
+            text-decoration: underline;
+        }
+
+        .products-banner {
+            background: linear-gradient(135deg, var(--dark-card), rgba(30, 30, 30, 0.9));
+            border: 1px solid var(--gold);
+            border-radius: var(--radius-xl);
+            padding: var(--space-8);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .products-banner h3 {
+            font-family: var(--font-display);
+            font-size: var(--text-2xl);
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: var(--space-4);
+        }
+
+        .products-banner-form {
+            display: flex;
+            gap: var(--space-4);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .products-banner-form input {
+            flex: 1;
+            padding: var(--space-3) var(--space-4);
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(212, 160, 23, 0.3);
+            border-radius: var(--radius-md);
+            color: var(--cream);
+            font-size: var(--text-base);
+            transition: border-color var(--transition-fast);
+        }
+
+        .products-banner-form input::placeholder {
+            color: rgba(245, 240, 232, 0.5);
+        }
+
+        .products-banner-form input:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .products-banner-form button {
+            padding: var(--space-3) var(--space-6);
+            background: var(--crimson);
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: var(--text-base);
+            letter-spacing: 1px;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+        }
+
+        .products-banner-form button:hover {
+            background: var(--deep-red);
+            transform: scale(1.03);
+        }
+
+        @media (max-width: 1024px) {
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .products-banner-form {
+                flex-direction: column;
+            }
+        }
+
+        /* ===== FANS SECTION ===== */
+        #fans {
+            padding: var(--space-24) 0;
+            background: repeating-linear-gradient(-45deg,
+                    #111,
+                    #111 10px,
+                    #161010 10px,
+                    #161010 20px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .fans-header {
+            text-align: center;
+            margin-bottom: var(--space-12);
+        }
+
+        .fans-title {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-4xl), 8vw, var(--text-7xl));
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .fans-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--crimson);
+            box-shadow: 0 4px 0 var(--crimson);
+        }
+
+        .fans-subtitle {
+            font-size: var(--text-lg);
+            color: var(--cream);
+            opacity: 0.8;
+            margin-top: var(--space-6);
+        }
+
+        .marquee-container {
+            margin-bottom: var(--space-12);
+            overflow: hidden;
+        }
+
+        .marquee {
+            display: flex;
+            gap: var(--space-6);
+            padding: var(--space-4) 0;
+        }
+
+        .marquee-row-1 {
+            animation: marqueeLeft 40s linear infinite;
+        }
+
+        .marquee-row-2 {
+            animation: marqueeRight 40s linear infinite;
+        }
+
+        @keyframes marqueeLeft {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @keyframes marqueeRight {
+            from {
+                transform: translateX(-50%);
+            }
+
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        .testimonial-card {
+            flex-shrink: 0;
+            width: 350px;
+            padding: var(--space-6);
+            background: var(--dark-card);
+            border: 1px solid rgba(192, 57, 43, 0.2);
+            border-radius: var(--radius-xl);
+        }
+
+        .testimonial-stars {
+            display: flex;
+            gap: 2px;
+            color: var(--crimson);
+            margin-bottom: var(--space-3);
+        }
+
+        .testimonial-quote {
+            font-style: italic;
+            color: var(--cream);
+            margin-bottom: var(--space-4);
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-12);
+            padding: var(--space-8) 0;
+            margin-bottom: var(--space-8);
+        }
+
+        .stat {
+            text-align: center;
+            padding: 0 var(--space-8);
+            border-right: 2px solid var(--crimson);
+        }
+
+        .stat:last-child {
+            border-right: none;
+        }
+
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-3xl), 6vw, var(--text-5xl));
+            color: var(--white);
+        }
+
+        .stat-label {
+            font-size: var(--text-sm);
+            color: var(--cream);
+            opacity: 0.7;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .fans-cta {
+            text-align: center;
+        }
+
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-3);
+            padding: var(--space-4) var(--space-8);
+            background: transparent;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            font-family: var(--font-display);
+            font-size: var(--text-lg);
+            letter-spacing: 1px;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-base);
+        }
+
+        .share-btn:hover {
+            background: var(--gold);
+            color: var(--black);
+            transform: scale(1.03);
+        }
+
+        @media (max-width: 768px) {
+            .stats-bar {
+                flex-direction: column;
+                gap: var(--space-6);
+            }
+
+            .stat {
+                border-right: none;
+                border-bottom: 2px solid var(--crimson);
+                padding: var(--space-4) 0;
+            }
+
+            .stat:last-child {
+                border-bottom: none;
+            }
+        }
+
+        /* ===== SIGNUP SECTION ===== */
+        #signup {
+            padding: var(--space-24) var(--space-6);
+            background: var(--dark-crimson);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #signup::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                repeating-linear-gradient(45deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(0, 0, 0, 0.1) 2px,
+                    rgba(0, 0, 0, 0.1) 4px);
+            pointer-events: none;
+        }
+
+        .signup-frame {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: var(--space-12);
+            border: 2px solid var(--gold);
+            border-radius: var(--radius-2xl);
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .signup-title {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-4xl), 8vw, var(--text-6xl));
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-align: center;
+            margin-bottom: var(--space-4);
+            background: linear-gradient(90deg, var(--white), var(--gold), var(--white));
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 3s linear infinite;
+        }
+
+        @keyframes shimmer {
+            from {
+                background-position: 200% center;
+            }
+
+            to {
+                background-position: -200% center;
+            }
+        }
+
+        .signup-subtitle {
+            font-size: var(--text-lg);
+            color: var(--white);
+            text-align: center;
+            margin-bottom: var(--space-8);
+            opacity: 0.9;
+        }
+
+        .signup-benefits {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-4);
+            margin-bottom: var(--space-8);
+        }
+
+        .signup-benefit {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-2);
+            color: var(--white);
+            font-size: var(--text-sm);
+        }
+
+        .signup-benefit .icon {
+            color: var(--gold);
+            flex-shrink: 0;
+        }
+
+        .signup-form {
+            margin-bottom: var(--space-6);
+        }
+
+        .signup-form-group {
+            display: flex;
+            gap: var(--space-3);
+            margin-bottom: var(--space-3);
+        }
+
+        .signup-input {
+            flex: 1;
+            padding: var(--space-4);
+            background: rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(212, 160, 23, 0.3);
+            border-radius: var(--radius-md);
+            color: var(--cream);
+            font-size: var(--text-base);
+            transition: all var(--transition-fast);
+        }
+
+        .signup-input::placeholder {
+            color: rgba(245, 240, 232, 0.5);
+        }
+
+        .signup-input:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.2);
+        }
+
+        .signup-input.error {
+            border-color: #ff4444;
+            animation: shake 0.5s ease;
+        }
+
+        @keyframes shake {
+
+            0%,
+            100% {
+                transform: translateX(0);
+            }
+
+            20%,
+            60% {
+                transform: translateX(-5px);
+            }
+
+            40%,
+            80% {
+                transform: translateX(5px);
+            }
+        }
+
+        .signup-submit {
+            width: 100%;
+            padding: var(--space-4);
+            background: var(--cream);
+            color: var(--crimson);
+            font-family: var(--font-display);
+            font-size: var(--text-lg);
+            letter-spacing: 1px;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-base);
+        }
+
+        .signup-submit:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .signup-privacy {
+            font-size: var(--text-xs);
+            color: var(--white);
+            opacity: 0.6;
+            text-align: center;
+        }
+
+        .signup-success {
+            display: none;
+            text-align: center;
+            padding: var(--space-8);
+        }
+
+        .signup-success.visible {
+            display: block;
+            animation: fadeUp 0.5s ease;
+        }
+
+        .signup-success-icon {
+            font-size: var(--text-6xl);
+            margin-bottom: var(--space-4);
+            animation: confetti 0.5s ease;
+        }
+
+        @keyframes confetti {
+            0% {
+                transform: scale(0) rotate(-180deg);
+            }
+
+            100% {
+                transform: scale(1) rotate(0);
+            }
+        }
+
+        .signup-success h3 {
+            font-family: var(--font-display);
+            font-size: var(--text-3xl);
+            color: var(--white);
+            margin-bottom: var(--space-3);
+        }
+
+        .signup-success p {
+            color: var(--white);
+            opacity: 0.9;
+        }
+
+        .signup-trust {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-8);
+            margin-top: var(--space-8);
+            padding-top: var(--space-6);
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .signup-trust-item {
+            text-align: center;
+            color: var(--white);
+            font-size: var(--text-sm);
+            opacity: 0.8;
+        }
+
+        .signup-legal {
+            text-align: center;
+            margin-top: var(--space-4);
+        }
+
+        .signup-legal a {
+            font-size: var(--text-xs);
+            color: var(--white);
+            opacity: 0.5;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            .signup-frame {
+                padding: var(--space-8);
+            }
+
+            .signup-benefits {
+                grid-template-columns: 1fr;
+            }
+
+            .signup-form-group {
+                flex-direction: column;
+            }
+
+            .signup-trust {
+                flex-direction: column;
+                gap: var(--space-4);
+            }
+        }
+
+        /* ===== FIND IT SECTION ===== */
+        #find-it {
+            padding: var(--space-24) 0;
+            background: #0A0A0A;
+            position: relative;
+        }
+
+        #find-it::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                linear-gradient(rgba(192, 57, 43, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(192, 57, 43, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none;
+        }
+
+        .findit-header {
+            text-align: center;
+            margin-bottom: var(--space-12);
+        }
+
+        .findit-title {
+            font-family: var(--font-display);
+            font-size: clamp(var(--text-4xl), 8vw, var(--text-6xl));
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .findit-title .highlight {
+            color: var(--crimson);
+        }
+
+        .findit-subtitle {
+            font-size: var(--text-lg);
+            color: var(--cream);
+            opacity: 0.8;
+            margin-top: var(--space-4);
+        }
+
+        .locator {
+            max-width: 600px;
+            margin: 0 auto var(--space-12);
+            position: relative;
+            z-index: 1;
+        }
+
+        .locator-form {
+            display: flex;
+            gap: var(--space-4);
+            margin-bottom: var(--space-6);
+        }
+
+        .locator-input {
+            flex: 1;
+            padding: var(--space-4);
+            background: rgba(30, 30, 30, 0.8);
+            border: 2px solid rgba(212, 160, 23, 0.3);
+            border-radius: var(--radius-md);
+            color: var(--cream);
+            font-size: var(--text-base);
+            transition: border-color var(--transition-fast);
+        }
+
+        .locator-input::placeholder {
+            color: rgba(245, 240, 232, 0.5);
+        }
+
+        .locator-input:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .locator-submit {
+            padding: var(--space-4) var(--space-8);
+            background: var(--crimson);
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: var(--text-base);
+            letter-spacing: 1px;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+            white-space: nowrap;
+        }
+
+        .locator-submit:hover {
+            background: var(--deep-red);
+            transform: scale(1.03);
+        }
+
+        .locator-results {
+            display: none;
+        }
+
+        .locator-results.visible {
+            display: block;
+            animation: fadeUp 0.5s ease;
+        }
+
+        .store-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-4);
+            background: var(--dark-card);
+            border: 1px solid rgba(192, 57, 43, 0.2);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-3);
+            transition: all var(--transition-fast);
+        }
+
+        .store-card:hover {
+            border-color: var(--crimson);
+        }
+
+        .store-info h4 {
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: var(--space-1);
+        }
+
+        .store-meta {
+            display: flex;
+            gap: var(--space-3);
+            font-size: var(--text-sm);
+        }
+
+        .store-distance {
+            color: var(--gold);
+        }
+
+        .store-status {
+            color: #4ade80;
+        }
+
+        .store-status.closed {
+            color: #f87171;
+        }
+
+        .store-link {
+            color: var(--gold);
+            font-size: var(--text-sm);
+            font-weight: 600;
+        }
+
+        .retailers {
+            margin-bottom: var(--space-12);
+            text-align: center;
+        }
+
+        .retailers-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: var(--space-4);
+            margin-bottom: var(--space-4);
+        }
+
+        .retailer-pill {
+            padding: var(--space-3) var(--space-6);
+            background: var(--dark-card);
+            border: 1px solid rgba(192, 57, 43, 0.2);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            color: var(--cream);
+            font-size: var(--text-sm);
+        }
+
+        .retailers-note {
+            font-size: var(--text-sm);
+            color: var(--cream);
+            opacity: 0.7;
+        }
+
+        .delivery-banner {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: var(--space-6);
+            background: var(--dark-card);
+            border: 2px solid var(--gold);
+            border-radius: var(--radius-xl);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .delivery-banner h3 {
+            font-family: var(--font-display);
+            font-size: var(--text-2xl);
+            color: var(--gold);
+            margin-bottom: var(--space-2);
+        }
+
+        .delivery-banner p {
+            color: var(--cream);
+            margin-bottom: var(--space-4);
+        }
+
+        .delivery-banner a {
+            display: inline-block;
+            padding: var(--space-3) var(--space-6);
+            background: var(--gold);
+            color: var(--black);
+            font-weight: 700;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+        }
+
+        .delivery-banner a:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 640px) {
+            .locator-form {
+                flex-direction: column;
+            }
+
+            .store-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: var(--space-3);
+            }
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #080808;
+            border-top: 2px solid var(--crimson);
+            padding: var(--space-16) 0 var(--space-8);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--space-8);
+            margin-bottom: var(--space-12);
+        }
+
+        .footer-brand .logo {
+            font-family: var(--font-display);
+            font-size: var(--text-3xl);
+            color: var(--crimson);
+            letter-spacing: 2px;
+            margin-bottom: var(--space-2);
+        }
+
+        .footer-brand .tagline {
+            font-size: var(--text-sm);
+            color: var(--cream);
+            opacity: 0.8;
+            margin-bottom: var(--space-4);
+        }
+
+        .footer-brand .copyright {
+            font-size: var(--text-xs);
+            color: var(--cream);
+            opacity: 0.6;
+            margin-bottom: var(--space-4);
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: var(--space-3);
+        }
+
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            border: 1px solid rgba(192, 57, 43, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-xs);
+            font-weight: 700;
+            color: var(--cream);
+            transition: all var(--transition-fast);
+        }
+
+        .social-icon:hover {
+            background: var(--crimson);
+            border-color: var(--crimson);
+        }
+
+        .footer-column h4 {
+            font-family: var(--font-display);
+            font-size: var(--text-lg);
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--space-4);
+        }
+
+        .footer-column ul li {
+            margin-bottom: var(--space-2);
+        }
+
+        .footer-column ul li a {
+            font-size: var(--text-sm);
+            color: var(--cream);
+            opacity: 0.7;
+            transition: all var(--transition-fast);
+        }
+
+        .footer-column ul li a:hover {
+            opacity: 1;
+            color: var(--gold);
+        }
+
+        .footer-legal .drink-note {
+            font-size: var(--text-xs);
+            font-style: italic;
+            color: var(--cream);
+            opacity: 0.5;
+            margin-top: var(--space-4);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--crimson);
+            padding-top: var(--space-6);
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-style: italic;
+            color: var(--gold);
+            font-size: var(--text-sm);
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== AGE GATE MODAL ===== */
+        .age-gate {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition-base);
+        }
+
+        .age-gate.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .age-gate-card {
+            background: var(--dark-card);
+            border: 2px solid var(--crimson);
+            border-radius: var(--radius-2xl);
+            padding: var(--space-12);
+            max-width: 400px;
+            text-align: center;
+            transform: scale(0.9);
+            transition: transform var(--transition-base);
+        }
+
+        .age-gate.visible .age-gate-card {
+            transform: scale(1);
+        }
+
+        .age-gate-logo {
+            font-family: var(--font-display);
+            font-size: var(--text-3xl);
+            color: var(--crimson);
+            margin-bottom: var(--space-6);
+        }
+
+        .age-gate-title {
+            font-family: var(--font-display);
+            font-size: var(--text-2xl);
+            color: var(--white);
+            margin-bottom: var(--space-4);
+        }
+
+        .age-gate-text {
+            color: var(--cream);
+            opacity: 0.8;
+            margin-bottom: var(--space-6);
+        }
+
+        .age-gate-buttons {
+            display: flex;
+            gap: var(--space-4);
+        }
+
+        .age-gate-btn {
+            flex: 1;
+            padding: var(--space-4);
+            font-family: var(--font-display);
+            font-size: var(--text-base);
+            letter-spacing: 1px;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+        }
+
+        .age-gate-btn.yes {
+            background: var(--crimson);
+            color: var(--white);
+        }
+
+        .age-gate-btn.yes:hover {
+            background: var(--deep-red);
+            transform: scale(1.03);
+        }
+
+        .age-gate-btn.no {
+            background: var(--dark-card);
+            border: 1px solid var(--cream);
+            color: var(--cream);
+        }
+
+        .age-gate-btn.no:hover {
+            background: rgba(245, 240, 232, 0.1);
+        }
+
+        /* ===== UTILITY CLASSES ===== */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Focus visible for accessibility */
+        *:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Skip to Content Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Dr Pepper Home">DR PEPPER</a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links">
+                <a href="#flavors" class="nav-link">Flavors</a>
+                <a href="#story" class="nav-link">Story</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#fans" class="nav-link">Fans</a>
+                <a href="#find-it" class="nav-cta">Get Yours</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta" aria-hidden="true">
+        <a href="#find-it">FIND DR PEPPER NEAR YOU →</a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" role="alert" aria-live="polite">
+        <div class="toast-content">
+            <span class="toast-icon">🥤</span>
+            <div class="toast-text">
+                <p>Still deciding? Get exclusive access to new flavors first!</p>
+                <a href="#signup">Join the Pepper Pass →</a>
+            </div>
+            <button class="toast-close" aria-label="Dismiss notification">×</button>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- HERO SECTION -->
+        <section id="hero" aria-labelledby="hero-title">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="hero-overline">EST. 1885 · WACO, TEXAS</p>
+                    <h1 id="hero-title" class="hero-title">
+                        THERE'S
+                        <span class="highlight">NOTHING</span>
+                        ELSE LIKE IT.
+                    </h1>
+                    <p class="hero-subtitle">23 flavors twisted into one obsession. Cold, bold, and completely
+                        impossible to explain.</p>
+                    <div class="hero-ctas">
+                        <a href="#flavors" class="btn-primary">DISCOVER THE FLAVORS</a>
+                        <a href="#find-it" class="btn-secondary">FIND IT NEAR YOU →</a>
+                    </div>
+                    <div class="hero-social-proof">
+                        <span class="stars" aria-label="5 star rating">★★★★★</span>
+                        <span>OVER 1 BILLION CANS ENJOYED ANNUALLY</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="can-container">
+                        <div class="can">
+                            <div class="can-body">
+                                <div class="can-top"></div>
+                                <div class="can-tab"></div>
+                                <div class="can-logo">
+                                    <span class="dr">DR</span>
+                                    <span class="pepper">PEPPER</span>
+                                </div>
+                                <span class="can-tagline">23 Flavors</span>
+                                <div class="drop"></div>
+                                <div class="drop"></div>
+                                <div class="drop"></div>
+                            </div>
+                        </div>
+                        <div class="flavor-badges">
+                            <span class="flavor-badge">Cherry</span>
+                            <span class="flavor-badge">Vanilla</span>
+                            <span class="flavor-badge">Caramel</span>
+                            <span class="flavor-badge">Spice</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" aria-hidden="true">
+                <span>Scroll</span>
+                <span class="arrow">↓</span>
+            </div>
+        </section>
+
+        <!-- FLAVORS SECTION -->
+        <section id="flavors" aria-labelledby="flavors-title">
+            <div class="container">
+                <div class="flavors-header">
+                    <h2 id="flavors-title" class="flavors-title">
+                        WHAT'S <span class="underline">HIDING</span> INSIDE?
+                    </h2>
+                    <p class="flavors-subtitle">Every sip carries 23 distinct flavors. Most people can't name them all.
+                        Can you?</p>
+                </div>
+
+                <div class="flavors-grid">
+                    <!-- Flavor tiles will be generated by JS -->
+                </div>
+
+                <div class="flavors-cta">
+                    <a href="#find-it" class="btn-primary">TASTE ALL 23 — BUY A CASE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- STORY SECTION -->
+        <section id="story" aria-labelledby="story-title">
+            <div class="story-wave">
+                <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                    <path fill="#111" d="M0,40 C480,80 960,0 1440,40 L1440,0 L0,0 Z" />
+                </svg>
+            </div>
+
+            <div class="container">
+                <h2 id="story-title" class="sr-only">The Dr Pepper Story</h2>
+
+                <!-- Block 1: Origin -->
+                <div class="story-block">
+                    <div class="story-content">
+                        <div class="story-year" data-parallax>1885</div>
+                        <h3 class="story-headline">Born in a Texas Pharmacy</h3>
+                        <p class="story-body">Charles Alderton didn't set out to create a legend. He was a pharmacist in
+                            Waco who loved the smell of the soda fountain. He spent months experimenting until he found
+                            something nobody could describe — so nobody tried. They just kept asking for 'a Dr Pepper.'
+                        </p>
+                    </div>
+                    <div class="story-visual">
+                        <div class="apothecary-bottle" aria-hidden="true">
+                            <div class="bottle-neck"></div>
+                            <div class="bottle-body">
+                                <div class="bottle-label">Dr<br>Pepper</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="story-quote">The original formula has never been revealed.</p>
+
+                <!-- Block 2: Mystery -->
+                <div class="story-block">
+                    <div class="story-content">
+                        <h3 class="story-headline">The Recipe Nobody Knows</h3>
+                        <p class="story-body">The original formula has never been fully revealed. No single flavor
+                            dominates. No expert has cracked it. That's not a bug — it's the whole point. Dr Pepper
+                            isn't meant to be understood. It's meant to be experienced.</p>
+                    </div>
+                    <div class="story-visual">
+                        <div class="vault-door" aria-hidden="true">
+                            <div class="vault-spokes"></div>
+                            <div class="vault-handle"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 3: Culture -->
+                <div class="story-block">
+                    <div class="story-content">
+                        <div class="story-year" data-parallax>139</div>
+                        <h3 class="story-headline">Years. Still Impossible to Copy.</h3>
+                        <p class="story-body">Every imitator has tried. None have landed. Because Dr Pepper isn't a
+                            flavor — it's a feeling. The feeling of choosing something that doesn't need to explain
+                            itself.</p>
+                    </div>
+                    <div class="story-visual">
+                        <div class="timeline">
+                            <div class="timeline-bar">
+                                <div class="timeline-fill"></div>
+                            </div>
+                            <div class="timeline-dots">
+                                <div class="timeline-dot">
+                                    <div class="timeline-dot-circle"></div>
+                                    <span class="timeline-dot-year">1885</span>
+                                </div>
+                                <div class="timeline-dot">
+                                    <div class="timeline-dot-circle"></div>
+                                    <span class="timeline-dot-year">1950</span>
+                                </div>
+                                <div class="timeline-dot">
+                                    <div class="timeline-dot-circle"></div>
+                                    <span class="timeline-dot-year">NOW</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section id="products" aria-labelledby="products-title">
+            <div class="bokeh bokeh-1" aria-hidden="true"></div>
+            <div class="bokeh bokeh-2" aria-hidden="true"></div>
+            <div class="bokeh bokeh-3" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="products-title" class="section-title">PICK YOUR POISON</h2>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product cards will be generated by JS -->
+                </div>
+
+                <div class="products-banner">
+                    <h3>NEW DROP EVERY SEASON. JOIN THE LIST.</h3>
+                    <form class="products-banner-form" id="products-email-form">
+                        <input type="email" placeholder="your@email.com" required aria-label="Email address">
+                        <button type="submit">JOIN NOW</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FANS SECTION -->
+        <section id="fans" aria-labelledby="fans-title">
+            <div class="container">
+                <div class="fans-header">
+                    <h2 id="fans-title" class="fans-title">THE PEPPER PEOPLE</h2>
+                    <p class="fans-subtitle">Real fans. Real obsession. Seriously, it gets intense.</p>
+                </div>
+            </div>
+
+            <div class="marquee-container">
+                <div class="marquee marquee-row-1">
+                    <!-- Testimonials row 1 - duplicated for seamless loop -->
+                </div>
+                <div class="marquee marquee-row-2">
+                    <!-- Testimonials row 2 - duplicated for seamless loop -->
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="stats-bar">
+                    <div class="stat">
+                        <div class="stat-number" data-target="139">0</div>
+                        <div class="stat-label">Years of Unmatched Flavor</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="1" data-suffix="B+">0</div>
+                        <div class="stat-label">Cans Enjoyed Each Year</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="23">0</div>
+                        <div class="stat-label">Flavors. Zero Explanations.</div>
+                    </div>
+                </div>
+
+                <div class="fans-cta">
+                    <button class="share-btn" id="share-btn" aria-label="Share on Twitter">
+                        <span>JOIN THE PEPPER PEOPLE</span>
+                        <span>→</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIGNUP SECTION -->
+        <section id="signup" aria-labelledby="signup-title">
+            <div class="signup-frame">
+                <h2 id="signup-title" class="signup-title">GET THE PEPPER PASS</h2>
+                <p class="signup-subtitle">First access to new drops. Exclusive merch. Secret flavor reveals. For real
+                    fans only. No spam. Unsubscribe anytime.</p>
+
+                <div class="signup-benefits">
+                    <div class="signup-benefit">
+                        <span class="icon">✦</span>
+                        <span>Early access to limited edition flavors</span>
+                    </div>
+                    <div class="signup-benefit">
+                        <span class="icon">✦</span>
+                        <span>Free Dr Pepper merch drops (random, no warning)</span>
+                    </div>
+                    <div class="signup-benefit">
+                        <span class="icon">✦</span>
+                        <span>Insider stories from 139 years of flavor history</span>
+                    </div>
+                    <div class="signup-benefit">
+                        <span class="icon">✦</span>
+                        <span>Exclusive "23 Flavors" digital collectibles</span>
+                    </div>
+                </div>
+
+                <form class="signup-form" id="signup-form">
+                    <div class="signup-form-group">
+                        <input type="email" class="signup-input" placeholder="your@email.com" required
+                            aria-label="Email address" id="signup-email">
+                        <button type="submit" class="signup-submit">CLAIM MY PASS →</button>
+                    </div>
+                    <p class="signup-privacy">We don't sell your data. We're not that kind of brand.</p>
+                </form>
+
+                <div class="signup-success" id="signup-success">
+                    <div class="signup-success-icon">🎉</div>
+                    <h3>You're In!</h3>
+                    <p>Welcome to the Pepper Pass. Check your inbox for confirmation.</p>
+                </div>
+
+                <div class="signup-trust">
+                    <div class="signup-trust-item">Join 2.4 million fans already on the list</div>
+                    <div class="signup-trust-item">★★★★★ Rated 4.9 by our community</div>
+                </div>
+
+                <div class="signup-legal">
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FIND IT SECTION -->
+        <section id="find-it" aria-labelledby="findit-title">
+            <div class="container">
+                <div class="findit-header">
+                    <h2 id="findit-title" class="findit-title">WHERE TO GET YOUR <span class="highlight">FIX</span></h2>
+                    <p class="findit-subtitle">It's closer than you think. And it's cold.</p>
+                </div>
+
+                <div class="locator">
+                    <form class="locator-form" id="locator-form">
+                        <input type="text" class="locator-input" placeholder="Enter your zip code or city"
+                            aria-label="Location search" id="locator-input">
+                        <button type="submit" class="locator-submit">FIND STORES →</button>
+                    </form>
+
+                    <div class="locator-results" id="locator-results">
+                        <div class="store-card">
+                            <div class="store-info">
+                                <h4>Walmart Supercenter</h4>
+                                <div class="store-meta">
+                                    <span class="store-distance">0.4 miles</span>
+                                    <span class="store-status">Open Now</span>
+                                </div>
+                            </div>
+                            <a href="#" class="store-link">Get Directions →</a>
+                        </div>
+                        <div class="store-card">
+                            <div class="store-info">
+                                <h4>7-Eleven #4421</h4>
+                                <div class="store-meta">
+                                    <span class="store-distance">0.8 miles</span>
+                                    <span class="store-status">Open 24hrs</span>
+                                </div>
+                            </div>
+                            <a href="#" class="store-link">Get Directions →</a>
+                        </div>
+                        <div class="store-card">
+                            <div class="store-info">
+                                <h4>Target</h4>
+                                <div class="store-meta">
+                                    <span class="store-distance">1.2 miles</span>
+                                    <span class="store-status">Open Now</span>
+                                </div>
+                            </div>
+                            <a href="#" class="store-link">Get Directions →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="retailers">
+                    <div class="retailers-row">
+                        <span class="retailer-pill">Walmart</span>
+                        <span class="retailer-pill">Target</span>
+                        <span class="retailer-pill">Amazon</span>
+                        <span class="retailer-pill">Kroger</span>
+                        <span class="retailer-pill">7-Eleven</span>
+                        <span class="retailer-pill">Walgreens</span>
+                    </div>
+                    <p class="retailers-note">Available at 500,000+ locations nationwide</p>
+                </div>
+
+                <div class="delivery-banner">
+                    <h3>WANT IT NOW?</h3>
+                    <p>Get Dr Pepper delivered to your door in 2 hours</p>
+                    <a href="#" aria-label="Order on Amazon">Order on Amazon →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">DR PEPPER</div>
+                    <p class="tagline">23 Flavors. One Obsession.</p>
+                    <p class="copyright">© 1885–2025 Dr Pepper Snapple Group</p>
+                    <div class="footer-socials">
+                        <a href="https://twitter.com/drpepper" class="social-icon" aria-label="Twitter" target="_blank"
+                            rel="noopener">X</a>
+                        <a href="https://instagram.com/drpepper" class="social-icon" aria-label="Instagram"
+                            target="_blank" rel="noopener">IG</a>
+                        <a href="https://tiktok.com/@drpepper" class="social-icon" aria-label="TikTok" target="_blank"
+                            rel="noopener">TT</a>
+                        <a href="https://youtube.com/drpepper" class="social-icon" aria-label="YouTube" target="_blank"
+                            rel="noopener">YT</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#flavors">23 Flavors</a></li>
+                        <li><a href="#products">Product Lineup</a></li>
+                        <li><a href="#">Limited Editions</a></li>
+                        <li><a href="#">Fansville</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#signup">Pepper Pass Sign-Up</a></li>
+                        <li><a href="#fans">Fan Wall</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Press Inquiries</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column footer-legal">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Cookie Settings</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Do Not Sell My Info</a></li>
+                    </ul>
+                    <p class="drink-note">Drink Responsibly. Please recycle.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Made with obsession. Not apology.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AGE GATE MODAL -->
+    <div class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-gate-title">
+        <div class="age-gate-card">
+            <div class="age-gate-logo">DR PEPPER</div>
+            <h2 id="age-gate-title" class="age-gate-title">Are you 13 or older?</h2>
+            <p class="age-gate-text">We just need to verify your age to give you the full experience.</p>
+            <div class="age-gate-buttons">
+                <button class="age-gate-btn yes" id="age-yes">YES, LET'S GO</button>
+                <button class="age-gate-btn no" id="age-no">NO, TAKE ME BACK</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ===== FLAVOR DATA =====
+        const flavors = [
+            { name: 'Amaretto', icon: '🥃', note: 'Sweet almond warmth', intensity: 60, pairing: 'Pairs with: Dark chocolate' },
+            { name: 'Almond', icon: '🌰', note: 'Nutty undertone', intensity: 45, pairing: 'Pairs with: Vanilla ice cream' },
+            { name: 'Blackberry', icon: '🫐', note: 'Deep berry sweetness', intensity: 70, pairing: 'Pairs with: Lemon desserts' },
+            { name: 'Black Licorice', icon: '🖤', note: 'Bold anise finish', intensity: 55, pairing: 'Pairs with: Spiced nuts' },
+            { name: 'Caramel', icon: '🍮', note: 'Buttery richness', intensity: 80, pairing: 'Pairs with: Apple pie' },
+            { name: 'Carrot', icon: '🥕', note: 'Earthy surprise', intensity: 25, pairing: 'Pairs with: Carrot cake' },
+            { name: 'Clove', icon: '🌿', note: 'Warm spice kick', intensity: 50, pairing: 'Pairs with: Pumpkin pie' },
+            { name: 'Cherry', icon: '🍒', note: 'Classic fruity brightness', intensity: 85, pairing: 'Pairs with: Barbecue' },
+            { name: 'Cola', icon: '🥤', note: 'Familiar backbone', intensity: 75, pairing: 'Pairs with: Burgers' },
+            { name: 'Ginger', icon: '🫚', note: 'Zesty heat', intensity: 40, pairing: 'Pairs with: Asian cuisine' },
+            { name: 'Juniper', icon: '🌲', note: 'Piney freshness', intensity: 35, pairing: 'Pairs with: Savory snacks' },
+            { name: 'Lemon', icon: '🍋', note: 'Citrus brightness', intensity: 65, pairing: 'Pairs with: Seafood' },
+            { name: 'Molasses', icon: '🍯', note: 'Deep sweetness', intensity: 70, pairing: 'Pairs with: Baked beans' },
+            { name: 'Nutmeg', icon: '🫘', note: 'Warming spice', intensity: 45, pairing: 'Pairs with: Eggnog' },
+            { name: 'Orange', icon: '🍊', note: 'Subtle citrus lift', intensity: 55, pairing: 'Pairs with: Brunch' },
+            { name: 'Prune', icon: '🟤', note: 'Rich depth', intensity: 50, pairing: 'Pairs with: Cheese plate' },
+            { name: 'Plum', icon: '🍑', note: 'Stone fruit sweetness', intensity: 60, pairing: 'Pairs with: Pork dishes' },
+            { name: 'Pepper', icon: '🌶️', note: 'Subtle spice note', intensity: 30, pairing: 'Pairs with: Steaks' },
+            { name: 'Root Beer', icon: '🍺', note: 'Herbal complexity', intensity: 55, pairing: 'Pairs with: Hot dogs' },
+            { name: 'Rum', icon: '🏴‍☠️', note: 'Caribbean warmth', intensity: 40, pairing: 'Pairs with: Tropical desserts' },
+            { name: 'Tomato', icon: '🍅', note: 'Savory mystery', intensity: 20, pairing: 'Pairs with: Pizza' },
+            { name: 'Vanilla', icon: '🍦', note: 'Creamy smoothness', intensity: 90, pairing: 'Pairs with: Everything' },
+            { name: 'Wintergreen', icon: '❄️', note: 'Cool minty finish', intensity: 35, pairing: 'Pairs with: Mint chocolate' }
+        ];
+
+        // ===== PRODUCT DATA =====
+        const products = [
+            { name: 'Dr Pepper Original', tagline: 'The one that started it all', color: 'linear-gradient(135deg, #8B0000, #C0392B)', intensity: 5, limited: false },
+            { name: 'Dr Pepper Cherry', tagline: 'Sweeter. Bolder. Unrepentant.', color: 'linear-gradient(135deg, #DC143C, #FF6B6B)', intensity: 4, limited: false },
+            { name: 'Dr Pepper Zero Sugar', tagline: 'All 23 flavors. Zero compromise.', color: 'linear-gradient(135deg, #1a1a1a, #4a4a4a)', intensity: 5, limited: false },
+            { name: 'Dr Pepper Cream Soda', tagline: 'Velvet and fire in one can.', color: 'linear-gradient(135deg, #F5DEB3, #DEB887)', intensity: 4, limited: false },
+            { name: 'Dr Pepper Dark Berry', tagline: 'For the ones who want more.', color: 'linear-gradient(135deg, #4B0082, #8B008B)', intensity: 5, limited: false },
+            { name: 'Dr Pepper Strawberries & Cream', tagline: 'Surprisingly dangerous.', color: 'linear-gradient(135deg, #FF69B4, #FFB6C1)', intensity: 3, limited: true },
+            { name: 'Dr Pepper & Cream Soda Zero', tagline: 'Guilt-free obsession.', color: 'linear-gradient(135deg, #D2B48C, #C0392B)', intensity: 4, limited: true },
+            { name: 'Dr Pepper Fansville Reserve', tagline: 'Not for the timid.', color: 'linear-gradient(135deg, #D4A017, #8B0000)', intensity: 5, limited: true }
+        ];
+
+        // ===== TESTIMONIALS DATA =====
+        const testimonials = [
+            { quote: "I've been drinking Dr Pepper since I was 8. I'm 34. Do the math.", author: "@pepperjunkie" },
+            { quote: "My therapist says my relationship with Dr Pepper is 'concerning.' She doesn't get it.", author: "@texas_tess" },
+            { quote: "Tried to quit. Lasted 4 days. It's not a phase.", author: "@drp_for_life" },
+            { quote: "I drove 40 minutes because one gas station still had Fansville Reserve in stock.", author: "@midwest_mike" },
+            { quote: "Paired it with a steak. It worked. Fight me.", author: "@bbq_bob_actual" },
+            { quote: "The 23 flavors theory lives rent-free in my head.", author: "@conspiracyandsoda" }
+        ];
+
+        // ===== DOM ELEMENTS =====
+        const nav = document.querySelector('.nav');
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        const scrollProgress = document.querySelector('.scroll-progress');
+        const mobileStickyCta = document.querySelector('.mobile-sticky-cta');
+        const toast = document.querySelector('.toast');
+        const toastClose = document.querySelector('.toast-close');
+        const ageGate = document.getElementById('age-gate');
+        const ageYes = document.getElementById('age-yes');
+        const ageNo = document.getElementById('age-no');
+
+        // ===== AGE GATE =====
+        function checkAgeGate() {
+            if (!sessionStorage.getItem('ageVerified')) {
+                ageGate.classList.add('visible');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        ageYes.addEventListener('click', () => {
+            sessionStorage.setItem('ageVerified', 'true');
+            ageGate.classList.remove('visible');
+            document.body.style.overflow = '';
+        });
+
+        ageNo.addEventListener('click', () => {
+            window.location.href = 'https://www.google.com';
+        });
+
+        // ===== NAVIGATION =====
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', !expanded);
+        });
+
+        // Close mobile nav on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // ===== SCROLL EFFECTS =====
+        let lastScroll = 0;
+        let heroHeight = document.getElementById('hero').offsetHeight;
+        let toastShown = false;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            // Nav scroll effect
+            if (currentScroll > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+
+            // Scroll progress bar
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (currentScroll / docHeight) * 100;
+            scrollProgress.style.width = progress + '%';
+
+            // Mobile sticky CTA
+            if (currentScroll > heroHeight) {
+                mobileStickyCta.classList.add('visible');
+            } else {
+                mobileStickyCta.classList.remove('visible');
+            }
+
+            // Active nav link
+            updateActiveNavLink();
+
+            lastScroll = currentScroll;
+        });
+
+        // ===== ACTIVE NAV LINK (SCROLL SPY) =====
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinkElements = document.querySelectorAll('.nav-link');
+
+            let currentSection = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.offsetHeight;
+
+                if (window.pageYOffset >= sectionTop && window.pageYOffset < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            navLinkElements.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // ===== TOAST NOTIFICATION =====
+        setTimeout(() => {
+            if (!toastShown) {
+                toast.classList.add('visible');
+                toastShown = true;
+            }
+        }, 30000);
+
+        toastClose.addEventListener('click', () => {
+            toast.classList.remove('visible');
+        });
+
+        // ===== INTERSECTION OBSERVER =====
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+
+                    // Animate stats
+                    if (entry.target.classList.contains('stat')) {
+                        animateCounter(entry.target.querySelector('.stat-number'));
+                    }
+
+                    // Animate timeline
+                    if (entry.target.classList.contains('timeline')) {
+                        entry.target.classList.add('visible');
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // ===== ANIMATE COUNTER =====
+        function animateCounter(element) {
+            const target = parseInt(element.dataset.target);
+            const suffix = element.dataset.suffix || '';
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                element.textContent = Math.floor(current) + suffix;
+            }, 16);
+        }
+
+        // ===== GENERATE FLAVOR TILES =====
+        function generateFlavorTiles() {
+            const grid = document.querySelector('.flavors-grid');
+
+            flavors.forEach((flavor, index) => {
+                const tile = document.createElement('div');
+                tile.className = 'flavor-tile';
+                tile.style.transitionDelay = `${index * 50}ms`;
+
+                tile.innerHTML = `
+                    <div class="flavor-tile-inner">
+                        <div class="flavor-front">
+                            <div class="flavor-icon">${flavor.icon}</div>
+                            <div class="flavor-name">${flavor.name}</div>
+                            <div class="flavor-note">${flavor.note}</div>
+                        </div>
+                        <div class="flavor-back">
+                            <div class="flavor-back-title">${flavor.name}</div>
+                            <div class="flavor-intensity">
+                                <div class="flavor-intensity-label">Intensity</div>
+                                <div class="flavor-intensity-bar">
+                                    <div class="flavor-intensity-fill" style="width: ${flavor.intensity}%"></div>
+                                </div>
+                            </div>
+                            <div class="flavor-pairing">${flavor.pairing}</div>
+                            <button class="flavor-share" onclick="shareFlavor('${flavor.name}')">Share This ↗</button>
+                        </div>
+                    </div>
+                `;
+
+                tile.addEventListener('click', () => {
+                    tile.classList.toggle('flipped');
+                });
+
+                grid.appendChild(tile);
+                observer.observe(tile);
+            });
+        }
+
+        // ===== SHARE FLAVOR =====
+        function shareFlavor(flavorName) {
+            event.stopPropagation();
+            const text = `I discovered ${flavorName} is one of the 23 flavors in Dr Pepper! 🥤 #DrPepper #23Flavors`;
+            const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank', 'width=550,height=420');
+        }
+
+        // ===== GENERATE PRODUCT CARDS =====
+        function generateProductCards() {
+            const grid = document.querySelector('.products-grid');
+
+            products.forEach((product, index) => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.style.setProperty('--card-color', product.color.split(',')[1]);
+                card.style.transitionDelay = `${index * 100}ms`;
+
+                let intensityDots = '';
+                for (let i = 0; i < 5; i++) {
+                    intensityDots += `<span class="intensity-dot ${i < product.intensity ? 'filled' : ''}"></span>`;
+                }
+
+                card.innerHTML = `
+                    ${product.limited ? '<span class="product-badge">Limited Edition</span>' : ''}
+                    <div class="product-swatch" style="background: ${product.color}"></div>
+                    <h3 class="product-name">${product.name}</h3>
+                    <p class="product-tagline">${product.tagline}</p>
+                    <div class="product-intensity">${intensityDots}</div>
+                    <a href="#find-it" class="product-cta">Find It Near You →</a>
+                `;
+
+                grid.appendChild(card);
+                observer.observe(card);
+            });
+        }
+
+        // ===== GENERATE TESTIMONIALS =====
+        function generateTestimonials() {
+            const row1 = document.querySelector('.marquee-row-1');
+            const row2 = document.querySelector('.marquee-row-2');
+
+            // Double the testimonials for seamless loop
+            const doubled = [...testimonials, ...testimonials];
+
+            doubled.forEach((testimonial, index) => {
+                const card = document.createElement('div');
+                card.className = 'testimonial-card';
+                card.innerHTML = `
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-quote">"${testimonial.quote}"</p>
+                    <p class="testimonial-author">${testimonial.author}</p>
+                `;
+
+                if (index % 2 === 0) {
+                    row1.appendChild(card);
+                } else {
+                    row2.appendChild(card);
+                }
+            });
+        }
+
+        // ===== OBSERVE STORY BLOCKS =====
+        function observeStoryBlocks() {
+            document.querySelectorAll('.story-block').forEach(block => {
+                observer.observe(block);
+            });
+
+            document.querySelectorAll('.stat').forEach(stat => {
+                observer.observe(stat);
+            });
+
+            document.querySelectorAll('.timeline').forEach(timeline => {
+                observer.observe(timeline);
+            });
+        }
+
+        // ===== FORM HANDLERS =====
+        document.getElementById('signup-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('signup-email');
+            const form = document.getElementById('signup-form');
+            const success = document.getElementById('signup-success');
+
+            if (!email.value || !email.value.includes('@')) {
+                email.classList.add('error');
+                setTimeout(() => email.classList.remove('error'), 500);
+                return;
+            }
+
+            form.style.display = 'none';
+            success.classList.add('visible');
+        });
+
+        document.getElementById('locator-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const results = document.getElementById('locator-results');
+            results.classList.add('visible');
+        });
+
+        document.getElementById('products-email-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const input = e.target.querySelector('input');
+            if (input.value && input.value.includes('@')) {
+                alert('You\'re on the list! Watch your inbox for the latest drops.');
+                input.value = '';
+            }
+        });
+
+        // ===== SHARE BUTTON =====
+        document.getElementById('share-btn').addEventListener('click', () => {
+            const text = "I'm a Dr Pepper person and I'm not ashamed. 🥤 #DrPepper #23Flavors";
+            const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank', 'width=550,height=420');
+        });
+
+        // ===== PARALLAX EFFECT =====
+        window.addEventListener('scroll', () => {
+            const parallaxElements = document.querySelectorAll('[data-parallax]');
+            parallaxElements.forEach(el => {
+                const speed = 0.3;
+                const rect = el.getBoundingClientRect();
+                const scrolled = window.pageYOffset;
+                const yPos = -(scrolled * speed);
+                el.style.transform = `translateY(${yPos}px)`;
+            });
+        });
+
+        // ===== INITIALIZE =====
+        document.addEventListener('DOMContentLoaded', () => {
+            checkAgeGate();
+            generateFlavorTiles();
+            generateProductCards();
+            generateTestimonials();
+            observeStoryBlocks();
+        });
+    </script>
+</body>
+
+</html>
